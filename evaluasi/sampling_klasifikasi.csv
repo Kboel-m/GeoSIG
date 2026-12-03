@@ -1,0 +1,101 @@
+﻿kode,nama,kecamatan,kelas_lama,kelas_hitung_ulang,irisan_m2,jarak_m,kelas_ref_independen,sumber_ref,status,sampel
+12.06.11.2001,Payung,Payung,Beririsan,Beririsan,3363814.092,0.0,,,"Audit internal, bukan ground truth",K001
+12.06.12.2006,Tigapancur,Simpang Empat,Beririsan,Beririsan,300932.351,0.0,,,"Audit internal, bukan ground truth",K002
+12.06.04.2035,Bekerah,Tigapanah,Beririsan,Beririsan,4032296.366,0.0,,,"Audit internal, bukan ground truth",K003
+12.06.04.2034,Sukameriah,Tigapanah,Beririsan,Beririsan,1592538.552,0.0,,,"Audit internal, bukan ground truth",K004
+12.06.12.2007,Pintu Besi,Simpang Empat,Beririsan,Beririsan,1194667.285,0.0,,,"Audit internal, bukan ground truth",K005
+12.06.17.2004,Kutambaru,Tiganderket,Beririsan,Beririsan,901232.749,0.0,,,"Audit internal, bukan ground truth",K006
+12.06.11.2015,Gurukinayan,Payung,Beririsan,Beririsan,6541647.313,0.0,,,"Audit internal, bukan ground truth",K007
+12.06.11.2007,Selandi,Payung,Beririsan,Beririsan,446186.763,0.0,,,"Audit internal, bukan ground truth",K008
+12.06.12.2028,Jeraya,Simpang Empat,Beririsan,Beririsan,703749.364,0.0,,,"Audit internal, bukan ground truth",K009
+12.06.12.2024,Torong,Simpang Empat,Beririsan,Beririsan,8334.736,0.0,,,"Audit internal, bukan ground truth",K010
+12.06.12.2030,Perteguhen,Simpang Empat,Beririsan,Beririsan,166003.376,0.0,,,"Audit internal, bukan ground truth",K011
+12.06.12.2009,Gamber,Simpang Empat,Beririsan,Beririsan,3243856.478,0.0,,,"Audit internal, bukan ground truth",K012
+12.06.16.2009,Sukandebi,Naman Teran,Beririsan,Beririsan,1232794.918,0.0,,,"Audit internal, bukan ground truth",K013
+12.06.16.2014,Sigarang-garang,Naman Teran,Beririsan,Beririsan,10647413.603,0.0,,,"Audit internal, bukan ground truth",K014
+12.06.04.2036,Simacem,Tigapanah,Beririsan,Beririsan,2318402.463,0.0,,,"Audit internal, bukan ground truth",K015
+12.06.16.2005,Sukanalu,Naman Teran,Beririsan,Beririsan,667398.649,0.0,,,"Audit internal, bukan ground truth",K016
+12.06.17.2002,Mardingding,Tiganderket,Beririsan,Beririsan,5351434.02,0.0,,,"Audit internal, bukan ground truth",K017
+12.06.12.2005,Kutatengah,Simpang Empat,Beririsan,Beririsan,2067399.588,0.0,,,"Audit internal, bukan ground truth",K018
+12.06.12.2025,Berastepu,Simpang Empat,Beririsan,Beririsan,4564777.003,0.0,,,"Audit internal, bukan ground truth",K019
+12.06.16.2003,Kuta Tonggal,Naman Teran,Beririsan,Beririsan,2180603.931,0.0,,,"Audit internal, bukan ground truth",K020
+12.06.16.2002,Kutagugung,Naman Teran,Beririsan,Beririsan,798644.91,0.0,,,"Audit internal, bukan ground truth",K021
+12.06.17.2009,Perbaji,Tiganderket,Beririsan,Beririsan,47718.766,0.0,,,"Audit internal, bukan ground truth",K022
+12.06.11.2004,Rimo Kayu,Payung,Dekat,Dekat,0.0,730.967,,,"Audit internal, bukan ground truth",K023
+12.06.15.2007,Deram,Merdeka,Dekat,Dekat,0.0,832.986,,,"Audit internal, bukan ground truth",K024
+12.06.16.2013,Sukatepu,Naman Teran,Dekat,Dekat,0.0,123.582,,,"Audit internal, bukan ground truth",K025
+12.06.11.2025,Ujung Payung,Payung,Dekat,Dekat,0.0,568.767,,,"Audit internal, bukan ground truth",K026
+12.06.11.2017,Cimbang,Payung,Dekat,Dekat,0.0,576.865,,,"Audit internal, bukan ground truth",K027
+12.06.15.2009,Sada Perarih,Merdeka,Dekat,Dekat,0.0,965.303,,,"Audit internal, bukan ground truth",K028
+12.06.12.2022,Beganding,Simpang Empat,Dekat,Dekat,0.0,80.381,,,"Audit internal, bukan ground truth",K029
+12.06.17.2010,Temburun,Tiganderket,Dekat,Dekat,0.0,770.105,,,"Audit internal, bukan ground truth",K030
+12.06.16.2004,Naman,Naman Teran,Dekat,Dekat,0.0,636.868,,,"Audit internal, bukan ground truth",K031
+12.06.16.2007,Kutarayat,Naman Teran,Dekat,Dekat,0.0,587.711,,,"Audit internal, bukan ground truth",K032
+12.06.12.2026,Surbakti,Simpang Empat,Dekat,Dekat,0.0,312.073,,,"Audit internal, bukan ground truth",K033
+12.06.01.2007,Kandibata,Kabanjahe,Dekat,Dekat,0.0,984.161,,,"Audit internal, bukan ground truth",K034
+12.06.05.2008,Nagalingga,Merek,Luar,Luar,0.0,22869.878,,,"Audit internal, bukan ground truth",K035
+12.06.09.2002,Mbal-Mbal Petarum,Laubaleng,Luar,Luar,0.0,34439.381,,,"Audit internal, bukan ground truth",K036
+12.06.02.2004,Rumah Berastagi,Berastagi,Luar,Luar,0.0,6702.802,,,"Audit internal, bukan ground truth",K037
+12.06.06.2009,Kuta Gerat,Munte,Luar,Luar,0.0,3843.923,,,"Audit internal, bukan ground truth",K038
+12.06.04.2015,Kutajulu,Tigapanah,Luar,Luar,0.0,11853.203,,,"Audit internal, bukan ground truth",K039
+12.06.09.2014,Batu Rongkam,Laubaleng,Luar,Luar,0.0,38090.77,,,"Audit internal, bukan ground truth",K040
+12.06.03.2017,Tanjung Barus,Barusjahe,Luar,Luar,0.0,11290.843,,,"Audit internal, bukan ground truth",K041
+12.06.13.2006,Jinabun,Kutabuluh,Luar,Luar,0.0,1379.978,,,"Audit internal, bukan ground truth",K042
+12.06.07.2009,Juhar Ginting,Juhar,Luar,Luar,0.0,12618.286,,,"Audit internal, bukan ground truth",K043
+12.06.08.2015,Kuta Galoh,Tigabinanga,Luar,Luar,0.0,13446.503,,,"Audit internal, bukan ground truth",K044
+12.06.07.2012,Batu Mamak,Juhar,Luar,Luar,0.0,11714.342,,,"Audit internal, bukan ground truth",K045
+12.06.17.2006,Tiganderket,Tiganderket,Luar,Luar,0.0,1851.214,,,"Audit internal, bukan ground truth",K046
+12.06.04.2014,Kacinambun,Tigapanah,Luar,Luar,0.0,9508.821,,,"Audit internal, bukan ground truth",K047
+12.06.01.1009,Padang Mas,Kabanjahe,Luar,Luar,0.0,7040.102,,,"Audit internal, bukan ground truth",K048
+12.06.12.2014,Ndokumsiroga,Simpang Empat,Luar,Luar,0.0,1621.857,,,"Audit internal, bukan ground truth",K049
+12.06.04.2024,Kutambelin,Tigapanah,Luar,Luar,0.0,7766.845,,,"Audit internal, bukan ground truth",K050
+12.06.05.2009,Pangambatan,Merek,Luar,Luar,0.0,22405.537,,,"Audit internal, bukan ground truth",K051
+12.06.09.2003,Lau Peranggunen,Laubaleng,Luar,Luar,0.0,26963.401,,,"Audit internal, bukan ground truth",K052
+12.06.09.2008,Kutambelin,Laubaleng,Luar,Luar,0.0,24017.737,,,"Audit internal, bukan ground truth",K053
+12.06.12.2035,Bulanbaru,Simpang Empat,Luar,Luar,0.0,3694.04,,,"Audit internal, bukan ground truth",K054
+12.06.06.2011,Sarimunte,Munte,Luar,Luar,0.0,7244.783,,,"Audit internal, bukan ground truth",K055
+12.06.15.2002,Semangat,Merdeka,Luar,Luar,0.0,4370.519,,,"Audit internal, bukan ground truth",K056
+12.06.06.2014,Tanjung Beringin,Munte,Luar,Luar,0.0,5107.84,,,"Audit internal, bukan ground truth",K057
+12.06.08.2011,Simolap,Tigabinanga,Luar,Luar,0.0,19507.85,,,"Audit internal, bukan ground truth",K058
+12.06.03.2011,Talimbaru,Barusjahe,Luar,Luar,0.0,16564.447,,,"Audit internal, bukan ground truth",K059
+12.06.12.2019,Nangbelawan,Simpang Empat,Luar,Luar,0.0,2210.635,,,"Audit internal, bukan ground truth",K060
+12.06.08.2018,Kuta Buara,Tigabinanga,Luar,Luar,0.0,17217.654,,,"Audit internal, bukan ground truth",K061
+12.06.06.2015,Kuta Suah,Munte,Luar,Luar,0.0,1749.165,,,"Audit internal, bukan ground truth",K062
+12.06.08.2010,Pergendangen,Tigabinanga,Luar,Luar,0.0,15782.407,,,"Audit internal, bukan ground truth",K063
+12.06.07.2011,Pasar Baru,Juhar,Luar,Luar,0.0,16438.308,,,"Audit internal, bukan ground truth",K064
+12.06.07.2002,Lau Lingga,Juhar,Luar,Luar,0.0,13641.119,,,"Audit internal, bukan ground truth",K065
+12.06.11.2012,Batukarang,Payung,Luar,Luar,0.0,1596.808,,,"Audit internal, bukan ground truth",K066
+12.06.02.2010,Lau Gumba,Berastagi,Luar,Luar,0.0,7691.037,,,"Audit internal, bukan ground truth",K067
+12.06.09.2007,Perbulan,Laubaleng,Luar,Luar,0.0,27073.499,,,"Audit internal, bukan ground truth",K068
+12.06.03.2009,Bulanjahe,Barusjahe,Luar,Luar,0.0,14447.177,,,"Audit internal, bukan ground truth",K069
+12.06.01.1012,Gung Negeri,Kabanjahe,Luar,Luar,0.0,7761.065,,,"Audit internal, bukan ground truth",K070
+12.06.10.2005,Tanjung Pamah,Mardingding,Luar,Luar,0.0,29347.105,,,"Audit internal, bukan ground truth",K071
+12.06.02.2002,Gurusinga,Berastagi,Luar,Luar,0.0,4916.975,,,"Audit internal, bukan ground truth",K072
+12.06.05.2010,Tongging,Merek,Luar,Luar,0.0,25329.972,,,"Audit internal, bukan ground truth",K073
+12.06.05.2007,Sukamandi,Merek,Luar,Luar,0.0,12779.126,,,"Audit internal, bukan ground truth",K074
+12.06.03.2014,Bulanjulu,Barusjahe,Luar,Luar,0.0,15807.036,,,"Audit internal, bukan ground truth",K075
+12.06.07.2003,Kidupen,Juhar,Luar,Luar,0.0,16942.869,,,"Audit internal, bukan ground truth",K076
+12.06.06.2021,Gurubenua,Munte,Luar,Luar,0.0,5530.53,,,"Audit internal, bukan ground truth",K077
+12.06.08.2017,Kutambaru Punti,Tigabinanga,Luar,Luar,0.0,20451.869,,,"Audit internal, bukan ground truth",K078
+12.06.09.2006,Durin Rugun,Laubaleng,Luar,Luar,0.0,27993.749,,,"Audit internal, bukan ground truth",K079
+12.06.07.2022,Sukababo,Juhar,Luar,Luar,0.0,8898.946,,,"Audit internal, bukan ground truth",K080
+12.06.17.2012,Penampen,Tiganderket,Luar,Luar,0.0,3537.832,,,"Audit internal, bukan ground truth",K081
+12.06.04.2008,Bunuraya,Tigapanah,Luar,Luar,0.0,7139.136,,,"Audit internal, bukan ground truth",K082
+12.06.08.2002,Kem Kem,Tigabinanga,Luar,Luar,0.0,17721.092,,,"Audit internal, bukan ground truth",K083
+12.06.16.2006,Kebayaken,Naman Teran,Luar,Luar,0.0,1701.311,,,"Audit internal, bukan ground truth",K084
+12.06.13.2010,Buah Raya,Kutabuluh,Luar,Luar,0.0,11048.996,,,"Audit internal, bukan ground truth",K085
+12.06.08.1019,Tiga Binanga,Tigabinanga,Luar,Luar,0.0,12834.562,,,"Audit internal, bukan ground truth",K086
+12.06.05.2005,Nagara,Merek,Luar,Luar,0.0,16277.557,,,"Audit internal, bukan ground truth",K087
+12.06.06.2020,Sukarame,Munte,Luar,Luar,0.0,3584.026,,,"Audit internal, bukan ground truth",K088
+12.06.17.2015,Narigunung II,Tiganderket,Luar,Luar,0.0,5621.399,,,"Audit internal, bukan ground truth",K089
+12.06.06.2010,Pertumbungen,Munte,Luar,Luar,0.0,7161.929,,,"Audit internal, bukan ground truth",K090
+12.06.09.2015,Pintu Angin,Laubaleng,Luar,Luar,0.0,40717.207,,,"Audit internal, bukan ground truth",K091
+12.06.09.2013,Buluh Pancur,Laubaleng,Luar,Luar,0.0,28152.994,,,"Audit internal, bukan ground truth",K092
+12.06.03.2008,Barusjahe,Barusjahe,Luar,Luar,0.0,14227.444,,,"Audit internal, bukan ground truth",K093
+12.06.08.2004,Kuala,Tigabinanga,Luar,Luar,0.0,17442.667,,,"Audit internal, bukan ground truth",K094
+12.06.10.2007,Bandar Purba,Mardingding,Luar,Luar,0.0,37686.072,,,"Audit internal, bukan ground truth",K095
+12.06.14.2004,Melas,Dolat Rayat,Luar,Luar,0.0,8400.1,,,"Audit internal, bukan ground truth",K096
+12.06.07.2005,Bekilang,Juhar,Luar,Luar,0.0,12193.43,,,"Audit internal, bukan ground truth",K097
+12.06.07.2018,Ketawaren,Juhar,Luar,Luar,0.0,16766.598,,,"Audit internal, bukan ground truth",K098
+12.06.10.2004,Rimo Bunga,Mardingding,Luar,Luar,0.0,29947.907,,,"Audit internal, bukan ground truth",K099
+12.06.03.2018,Sarimanis,Barusjahe,Luar,Luar,0.0,13783.635,,,"Audit internal, bukan ground truth",K100

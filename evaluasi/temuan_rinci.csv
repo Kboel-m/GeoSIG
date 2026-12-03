@@ -1,0 +1,13 @@
+﻿layer,id,jenis,detail,tindakan
+sekolah,10202095,Geometri identik,Sama dengan 10201954; periksa apakah objek berbeda berbagi lokasi/geometri,Verifikasi; jangan hapus otomatis
+balai_kantor_lapangan,way/259918925,Atribut kosong,nama,Lengkapi dari sumber resmi bila tersedia
+penghubung_simpul,R03,Geometri identik,Sama dengan R02; periksa apakah objek berbeda berbagi lokasi/geometri,Verifikasi; jangan hapus otomatis
+penghubung_simpul,R06,Geometri identik,Sama dengan R04; periksa apakah objek berbeda berbagi lokasi/geometri,Verifikasi; jangan hapus otomatis
+penghubung_simpul,R10,Geometri identik,Sama dengan R02; periksa apakah objek berbeda berbagi lokasi/geometri,Verifikasi; jangan hapus otomatis
+penghubung_simpul,R12,Geometri identik,Sama dengan R01; periksa apakah objek berbeda berbagi lokasi/geometri,Verifikasi; jangan hapus otomatis
+penghubung_simpul,R13,Geometri identik,Sama dengan R01; periksa apakah objek berbeda berbagi lokasi/geometri,Verifikasi; jangan hapus otomatis
+penghubung_simpul,R14,Geometri identik,Sama dengan R01; periksa apakah objek berbeda berbagi lokasi/geometri,Verifikasi; jangan hapus otomatis
+penghubung_simpul,R16,Geometri identik,Sama dengan R02; periksa apakah objek berbeda berbagi lokasi/geometri,Verifikasi; jangan hapus otomatis
+penghubung_simpul,R17,Geometri identik,Sama dengan R15; periksa apakah objek berbeda berbagi lokasi/geometri,Verifikasi; jangan hapus otomatis
+penghubung_simpul,R19,Geometri identik,Sama dengan R05; periksa apakah objek berbeda berbagi lokasi/geometri,Verifikasi; jangan hapus otomatis
+penghubung_simpul,R20,Geometri identik,Sama dengan R02; periksa apakah objek berbeda berbagi lokasi/geometri,Verifikasi; jangan hapus otomatis

@@ -1,0 +1,16 @@
+'use strict';
+(()=>{
+ let pts=[],mode=null,draw=L.featureGroup().addTo(map),loc=L.featureGroup().addTo(map),locRequest=0;
+ const out=document.getElementById('measure-output'),R=6371000,rad=Math.PI/180;
+ const el=id=>document.getElementById(id),text=v=>out.textContent=v;
+ function hav(a,b){let z=Math.sin((b.lat-a.lat)*rad/2)**2+Math.cos(a.lat*rad)*Math.cos(b.lat*rad)*Math.sin((b.lng-a.lng)*rad/2)**2;return 2*R*Math.asin(Math.sqrt(Math.max(0,Math.min(1,z))))}
+ function area(p){return Math.abs(p.reduce((s,a,i)=>{let b=p[(i+1)%p.length],dl=((b.lng-a.lng+540)%360-180)*rad;return s+dl*(Math.sin(a.lat*rad)+Math.sin(b.lat*rad))},0))*R*R/2}
+ function start(m){pts=[];draw.clearLayers();mode=m;window.atlasMeasureMode=!!m;map.closePopup();map.getContainer().classList.toggle('measuring',!!m);el('measure-distance').setAttribute('aria-pressed',String(m==='distance'));el('measure-area').setAttribute('aria-pressed',String(m==='area'));el('measure-add').disabled=!m;el('measure-clear').disabled=!m;text(m?'Klik titik pada peta atau gunakan Tambah titik tengah. Hapus ukuran untuk keluar.':'Pilih alat ukur.')}
+ function add(p){if(!mode)return;map.closePopup();pts.push(p);draw.clearLayers();pts.forEach(p=>L.circleMarker(p,{radius:5,color:'#213e87',interactive:false}).addTo(draw));if(pts.length>=2){if(mode==='area'&&pts.length>=3)L.polygon(pts,{color:'#213e87',interactive:false}).addTo(draw);else L.polyline(pts,{color:'#213e87',interactive:false}).addTo(draw)}text(mode==='distance'?'Jarak Haversine: '+(pts.slice(1).reduce((s,p,i)=>s+hav(pts[i],p),0)/1000).toFixed(3)+' km · '+pts.length+' titik':pts.length<3?'Tambah minimal 3 titik.':'Luas bola (perkiraan): '+(area(pts)/10000).toFixed(3)+' ha · '+pts.length+' titik')}
+ el('measure-distance').onclick=()=>start(mode==='distance'?null:'distance');el('measure-area').onclick=()=>start(mode==='area'?null:'area');el('measure-clear').onclick=()=>start(null);el('measure-add').onclick=()=>add(map.getCenter());
+ // Capture clicks on markers/polygons as well as the empty map when measuring.
+ map.getContainer().addEventListener('click',e=>{if(!mode||e.target.closest('.leaflet-control,.leaflet-popup'))return;e.stopPropagation();add(map.mouseEventToLatLng(e))},true);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mode)start(null)});
+ el('location-clear').onclick=()=>{locRequest++;loc.clearLayers();el('location-clear').disabled=true;el('locate-me').disabled=false;text('Lokasi perangkat dihapus.')};
+ el('locate-me').onclick=()=>{if(!navigator.geolocation){text('Geolocation tidak didukung.');return}const id=++locRequest;el('locate-me').disabled=true;el('location-clear').disabled=false;text('Meminta izin lokasi perangkat…');navigator.geolocation.getCurrentPosition(p=>{if(id!==locRequest)return;el('locate-me').disabled=false;loc.clearLayers();let ll=[p.coords.latitude,p.coords.longitude];L.circle(ll,{radius:p.coords.accuracy,color:'#2765b0'}).addTo(loc);L.circleMarker(ll,{radius:7,color:'#2765b0'}).bindPopup('Lokasi perangkat (perkiraan)').addTo(loc);map.setView(ll,15);text('Lokasi perangkat · perkiraan akurasi '+Math.round(p.coords.accuracy)+' m; tidak disimpan.')},()=>{if(id!==locRequest)return;el('locate-me').disabled=false;text('Lokasi tidak tersedia atau izin ditolak. Gunakan HTTPS/localhost.')},{timeout:10000})};
+})();

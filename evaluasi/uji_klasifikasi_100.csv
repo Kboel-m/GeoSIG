@@ -1,0 +1,101 @@
+﻿kode,nama,kecamatan,kelas_lama,kelas_hitung_ulang,irisan_m2,jarak_m,kelas_ref_independen,sumber_ref,status,sampel,kelas_gpkg,irisan_gpkg_m2,jarak_gpkg_m,fid_gpkg,cocok,sumber_pembanding
+12.06.11.2001,Payung,Payung,Beririsan,Beririsan,3363814.092,0.0,,,"Audit internal, bukan ground truth",K001,Beririsan,3363811.3218038282,0.0,259,1,Sinabung.gpkg; sumber sama
+12.06.12.2006,Tigapancur,Simpang Empat,Beririsan,Beririsan,300932.351,0.0,,,"Audit internal, bukan ground truth",K002,Beririsan,300925.3587135128,0.0,136,1,Sinabung.gpkg; sumber sama
+12.06.04.2035,Bekerah,Tigapanah,Beririsan,Beririsan,4032296.366,0.0,,,"Audit internal, bukan ground truth",K003,Beririsan,4032296.365591292,0.0,142,1,Sinabung.gpkg; sumber sama
+12.06.04.2034,Sukameriah,Tigapanah,Beririsan,Beririsan,1592538.552,0.0,,,"Audit internal, bukan ground truth",K004,Beririsan,1592538.552188216,0.0,250,1,Sinabung.gpkg; sumber sama
+12.06.12.2007,Pintu Besi,Simpang Empat,Beririsan,Beririsan,1194667.285,0.0,,,"Audit internal, bukan ground truth",K005,Beririsan,1194665.6705237855,0.0,99,1,Sinabung.gpkg; sumber sama
+12.06.17.2004,Kutambaru,Tiganderket,Beririsan,Beririsan,901232.749,0.0,,,"Audit internal, bukan ground truth",K006,Beririsan,901231.0212236186,0.0,230,1,Sinabung.gpkg; sumber sama
+12.06.11.2015,Gurukinayan,Payung,Beririsan,Beririsan,6541647.313,0.0,,,"Audit internal, bukan ground truth",K007,Beririsan,6541674.005154982,0.0,224,1,Sinabung.gpkg; sumber sama
+12.06.11.2007,Selandi,Payung,Beririsan,Beririsan,446186.763,0.0,,,"Audit internal, bukan ground truth",K008,Beririsan,446197.3385137076,0.0,263,1,Sinabung.gpkg; sumber sama
+12.06.12.2028,Jeraya,Simpang Empat,Beririsan,Beririsan,703749.364,0.0,,,"Audit internal, bukan ground truth",K009,Beririsan,703735.4195270622,0.0,226,1,Sinabung.gpkg; sumber sama
+12.06.12.2024,Torong,Simpang Empat,Beririsan,Beririsan,8334.736,0.0,,,"Audit internal, bukan ground truth",K010,Beririsan,8333.07634350581,0.0,208,1,Sinabung.gpkg; sumber sama
+12.06.12.2030,Perteguhen,Simpang Empat,Beririsan,Beririsan,166003.376,0.0,,,"Audit internal, bukan ground truth",K011,Beririsan,165998.03377426416,0.0,244,1,Sinabung.gpkg; sumber sama
+12.06.12.2009,Gamber,Simpang Empat,Beririsan,Beririsan,3243856.478,0.0,,,"Audit internal, bukan ground truth",K012,Beririsan,3243856.477679841,0.0,151,1,Sinabung.gpkg; sumber sama
+12.06.16.2009,Sukandebi,Naman Teran,Beririsan,Beririsan,1232794.918,0.0,,,"Audit internal, bukan ground truth",K013,Beririsan,1232788.5125251063,0.0,201,1,Sinabung.gpkg; sumber sama
+12.06.16.2014,Sigarang-garang,Naman Teran,Beririsan,Beririsan,10647413.603,0.0,,,"Audit internal, bukan ground truth",K014,Beririsan,10647404.937767278,0.0,196,1,Sinabung.gpkg; sumber sama
+12.06.04.2036,Simacem,Tigapanah,Beririsan,Beririsan,2318402.463,0.0,,,"Audit internal, bukan ground truth",K015,Beririsan,2318411.493341765,0.0,198,1,Sinabung.gpkg; sumber sama
+12.06.16.2005,Sukanalu,Naman Teran,Beririsan,Beririsan,667398.649,0.0,,,"Audit internal, bukan ground truth",K016,Beririsan,667408.1791952396,0.0,200,1,Sinabung.gpkg; sumber sama
+12.06.17.2002,Mardingding,Tiganderket,Beririsan,Beririsan,5351434.02,0.0,,,"Audit internal, bukan ground truth",K017,Beririsan,5351447.956861062,0.0,234,1,Sinabung.gpkg; sumber sama
+12.06.12.2005,Kutatengah,Simpang Empat,Beririsan,Beririsan,2067399.588,0.0,,,"Audit internal, bukan ground truth",K018,Beririsan,2067401.0272293168,0.0,169,1,Sinabung.gpkg; sumber sama
+12.06.12.2025,Berastepu,Simpang Empat,Beririsan,Beririsan,4564777.003,0.0,,,"Audit internal, bukan ground truth",K019,Beririsan,4564777.0027716495,0.0,219,1,Sinabung.gpkg; sumber sama
+12.06.16.2003,Kuta Tonggal,Naman Teran,Beririsan,Beririsan,2180603.931,0.0,,,"Audit internal, bukan ground truth",K020,Beririsan,2180612.548791101,0.0,162,1,Sinabung.gpkg; sumber sama
+12.06.16.2002,Kutagugung,Naman Teran,Beririsan,Beririsan,798644.91,0.0,,,"Audit internal, bukan ground truth",K021,Beririsan,798648.6109937778,0.0,212,1,Sinabung.gpkg; sumber sama
+12.06.17.2009,Perbaji,Tiganderket,Beririsan,Beririsan,47718.766,0.0,,,"Audit internal, bukan ground truth",K022,Beririsan,47719.878823900595,0.0,267,1,Sinabung.gpkg; sumber sama
+12.06.11.2004,Rimo Kayu,Payung,Dekat,Dekat,0.0,730.967,,,"Audit internal, bukan ground truth",K023,Dekat,0.0,730.94216302906,268,1,Sinabung.gpkg; sumber sama
+12.06.15.2007,Deram,Merdeka,Dekat,Dekat,0.0,832.986,,,"Audit internal, bukan ground truth",K024,Dekat,0.0,832.979611922028,148,1,Sinabung.gpkg; sumber sama
+12.06.16.2013,Sukatepu,Naman Teran,Dekat,Dekat,0.0,123.582,,,"Audit internal, bukan ground truth",K025,Dekat,0.0,123.57279305465288,202,1,Sinabung.gpkg; sumber sama
+12.06.11.2025,Ujung Payung,Payung,Dekat,Dekat,0.0,568.767,,,"Audit internal, bukan ground truth",K026,Dekat,0.0,568.7472772057564,138,1,Sinabung.gpkg; sumber sama
+12.06.11.2017,Cimbang,Payung,Dekat,Dekat,0.0,576.865,,,"Audit internal, bukan ground truth",K027,Dekat,0.0,576.8792522211924,17,1,Sinabung.gpkg; sumber sama
+12.06.15.2009,Sada Perarih,Merdeka,Dekat,Dekat,0.0,965.303,,,"Audit internal, bukan ground truth",K028,Dekat,0.0,965.2995137534482,191,1,Sinabung.gpkg; sumber sama
+12.06.12.2022,Beganding,Simpang Empat,Dekat,Dekat,0.0,80.381,,,"Audit internal, bukan ground truth",K029,Dekat,0.0,80.40711608390684,7,1,Sinabung.gpkg; sumber sama
+12.06.17.2010,Temburun,Tiganderket,Dekat,Dekat,0.0,770.105,,,"Audit internal, bukan ground truth",K030,Dekat,0.0,770.1303015436896,257,1,Sinabung.gpkg; sumber sama
+12.06.16.2004,Naman,Naman Teran,Dekat,Dekat,0.0,636.868,,,"Audit internal, bukan ground truth",K031,Dekat,0.0,636.8569297342924,183,1,Sinabung.gpkg; sumber sama
+12.06.16.2007,Kutarayat,Naman Teran,Dekat,Dekat,0.0,587.711,,,"Audit internal, bukan ground truth",K032,Dekat,0.0,587.7479684464904,168,1,Sinabung.gpkg; sumber sama
+12.06.12.2026,Surbakti,Simpang Empat,Dekat,Dekat,0.0,312.073,,,"Audit internal, bukan ground truth",K033,Dekat,0.0,312.0843015979479,252,1,Sinabung.gpkg; sumber sama
+12.06.01.2007,Kandibata,Kabanjahe,Dekat,Dekat,0.0,984.161,,,"Audit internal, bukan ground truth",K034,Dekat,0.0,984.1556340085135,37,1,Sinabung.gpkg; sumber sama
+12.06.05.2008,Nagalingga,Merek,Luar,Luar,0.0,22869.878,,,"Audit internal, bukan ground truth",K035,Luar,0.0,22869.905449392612,80,1,Sinabung.gpkg; sumber sama
+12.06.09.2002,Mbal-Mbal Petarum,Laubaleng,Luar,Luar,0.0,34439.381,,,"Audit internal, bukan ground truth",K036,Luar,0.0,34439.42663987157,236,1,Sinabung.gpkg; sumber sama
+12.06.02.2004,Rumah Berastagi,Berastagi,Luar,Luar,0.0,6702.802,,,"Audit internal, bukan ground truth",K037,Luar,0.0,6702.810466208445,190,1,Sinabung.gpkg; sumber sama
+12.06.06.2009,Kuta Gerat,Munte,Luar,Luar,0.0,3843.923,,,"Audit internal, bukan ground truth",K038,Luar,0.0,3843.906331247415,52,1,Sinabung.gpkg; sumber sama
+12.06.04.2015,Kutajulu,Tigapanah,Luar,Luar,0.0,11853.203,,,"Audit internal, bukan ground truth",K039,Luar,0.0,11853.174713436483,56,1,Sinabung.gpkg; sumber sama
+12.06.09.2014,Batu Rongkam,Laubaleng,Luar,Luar,0.0,38090.77,,,"Audit internal, bukan ground truth",K040,Luar,0.0,38090.76836237028,217,1,Sinabung.gpkg; sumber sama
+12.06.03.2017,Tanjung Barus,Barusjahe,Luar,Luar,0.0,11290.843,,,"Audit internal, bukan ground truth",K041,Luar,0.0,11290.838841645991,205,1,Sinabung.gpkg; sumber sama
+12.06.13.2006,Jinabun,Kutabuluh,Luar,Luar,0.0,1379.978,,,"Audit internal, bukan ground truth",K042,Luar,0.0,1379.9744325601448,158,1,Sinabung.gpkg; sumber sama
+12.06.07.2009,Juhar Ginting,Juhar,Luar,Luar,0.0,12618.286,,,"Audit internal, bukan ground truth",K043,Luar,0.0,12618.262287719006,29,1,Sinabung.gpkg; sumber sama
+12.06.08.2015,Kuta Galoh,Tigabinanga,Luar,Luar,0.0,13446.503,,,"Audit internal, bukan ground truth",K044,Luar,0.0,13446.490373825192,51,1,Sinabung.gpkg; sumber sama
+12.06.07.2012,Batu Mamak,Juhar,Luar,Luar,0.0,11714.342,,,"Audit internal, bukan ground truth",K045,Luar,0.0,11714.318936354803,6,1,Sinabung.gpkg; sumber sama
+12.06.17.2006,Tiganderket,Tiganderket,Luar,Luar,0.0,1851.214,,,"Audit internal, bukan ground truth",K046,Luar,0.0,1851.2736543597036,258,1,Sinabung.gpkg; sumber sama
+12.06.04.2014,Kacinambun,Tigapanah,Luar,Luar,0.0,9508.821,,,"Audit internal, bukan ground truth",K047,Luar,0.0,9508.863354740328,35,1,Sinabung.gpkg; sumber sama
+12.06.01.1009,Padang Mas,Kabanjahe,Luar,Luar,0.0,7040.102,,,"Audit internal, bukan ground truth",K048,Luar,0.0,7040.127465061592,86,1,Sinabung.gpkg; sumber sama
+12.06.12.2014,Ndokumsiroga,Simpang Empat,Luar,Luar,0.0,1621.857,,,"Audit internal, bukan ground truth",K049,Luar,0.0,1621.8513748171317,239,1,Sinabung.gpkg; sumber sama
+12.06.04.2024,Kutambelin,Tigapanah,Luar,Luar,0.0,7766.845,,,"Audit internal, bukan ground truth",K050,Luar,0.0,7766.849454486292,59,1,Sinabung.gpkg; sumber sama
+12.06.05.2009,Pangambatan,Merek,Luar,Luar,0.0,22405.537,,,"Audit internal, bukan ground truth",K051,Luar,0.0,22405.520876799124,88,1,Sinabung.gpkg; sumber sama
+12.06.09.2003,Lau Peranggunen,Laubaleng,Luar,Luar,0.0,26963.401,,,"Audit internal, bukan ground truth",K052,Luar,0.0,26963.44337785829,68,1,Sinabung.gpkg; sumber sama
+12.06.09.2008,Kutambelin,Laubaleng,Luar,Luar,0.0,24017.737,,,"Audit internal, bukan ground truth",K053,Luar,0.0,24017.724392293265,166,1,Sinabung.gpkg; sumber sama
+12.06.12.2035,Bulanbaru,Simpang Empat,Luar,Luar,0.0,3694.04,,,"Audit internal, bukan ground truth",K054,Luar,0.0,3694.07330820813,144,1,Sinabung.gpkg; sumber sama
+12.06.06.2011,Sarimunte,Munte,Luar,Luar,0.0,7244.783,,,"Audit internal, bukan ground truth",K055,Luar,0.0,7244.758646748776,105,1,Sinabung.gpkg; sumber sama
+12.06.15.2002,Semangat,Merdeka,Luar,Luar,0.0,4370.519,,,"Audit internal, bukan ground truth",K056,Luar,0.0,4370.515373325453,192,1,Sinabung.gpkg; sumber sama
+12.06.06.2014,Tanjung Beringin,Munte,Luar,Luar,0.0,5107.84,,,"Audit internal, bukan ground truth",K057,Luar,0.0,5107.846950706356,133,1,Sinabung.gpkg; sumber sama
+12.06.08.2011,Simolap,Tigabinanga,Luar,Luar,0.0,19507.85,,,"Audit internal, bukan ground truth",K058,Luar,0.0,19507.846896703977,113,1,Sinabung.gpkg; sumber sama
+12.06.03.2011,Talimbaru,Barusjahe,Luar,Luar,0.0,16564.447,,,"Audit internal, bukan ground truth",K059,Luar,0.0,16564.45164270101,131,1,Sinabung.gpkg; sumber sama
+12.06.12.2019,Nangbelawan,Simpang Empat,Luar,Luar,0.0,2210.635,,,"Audit internal, bukan ground truth",K060,Luar,0.0,2210.6300622665094,84,1,Sinabung.gpkg; sumber sama
+12.06.08.2018,Kuta Buara,Tigabinanga,Luar,Luar,0.0,17217.654,,,"Audit internal, bukan ground truth",K061,Luar,0.0,17217.65149164597,50,1,Sinabung.gpkg; sumber sama
+12.06.06.2015,Kuta Suah,Munte,Luar,Luar,0.0,1749.165,,,"Audit internal, bukan ground truth",K062,Luar,0.0,1749.1290031273684,261,1,Sinabung.gpkg; sumber sama
+12.06.08.2010,Pergendangen,Tigabinanga,Luar,Luar,0.0,15782.407,,,"Audit internal, bukan ground truth",K063,Luar,0.0,15782.3942081284,94,1,Sinabung.gpkg; sumber sama
+12.06.07.2011,Pasar Baru,Juhar,Luar,Luar,0.0,16438.308,,,"Audit internal, bukan ground truth",K064,Luar,0.0,16438.293801207165,92,1,Sinabung.gpkg; sumber sama
+12.06.07.2002,Lau Lingga,Juhar,Luar,Luar,0.0,13641.119,,,"Audit internal, bukan ground truth",K065,Luar,0.0,13641.088282310695,66,1,Sinabung.gpkg; sumber sama
+12.06.11.2012,Batukarang,Payung,Luar,Luar,0.0,1596.808,,,"Audit internal, bukan ground truth",K066,Luar,0.0,1596.8090046641896,260,1,Sinabung.gpkg; sumber sama
+12.06.02.2010,Lau Gumba,Berastagi,Luar,Luar,0.0,7691.037,,,"Audit internal, bukan ground truth",K067,Luar,0.0,7691.032234847573,171,1,Sinabung.gpkg; sumber sama
+12.06.09.2007,Perbulan,Laubaleng,Luar,Luar,0.0,27073.499,,,"Audit internal, bukan ground truth",K068,Luar,0.0,27073.519866099894,243,1,Sinabung.gpkg; sumber sama
+12.06.03.2009,Bulanjahe,Barusjahe,Luar,Luar,0.0,14447.177,,,"Audit internal, bukan ground truth",K069,Luar,0.0,14447.150287379864,11,1,Sinabung.gpkg; sumber sama
+12.06.01.1012,Gung Negeri,Kabanjahe,Luar,Luar,0.0,7761.065,,,"Audit internal, bukan ground truth",K070,Luar,0.0,7761.127190158742,22,1,Sinabung.gpkg; sumber sama
+12.06.10.2005,Tanjung Pamah,Mardingding,Luar,Luar,0.0,29347.105,,,"Audit internal, bukan ground truth",K071,Luar,0.0,29347.119885867534,207,1,Sinabung.gpkg; sumber sama
+12.06.02.2002,Gurusinga,Berastagi,Luar,Luar,0.0,4916.975,,,"Audit internal, bukan ground truth",K072,Luar,0.0,4916.988913465569,225,1,Sinabung.gpkg; sumber sama
+12.06.05.2010,Tongging,Merek,Luar,Luar,0.0,25329.972,,,"Audit internal, bukan ground truth",K073,Luar,0.0,25330.005612960813,137,1,Sinabung.gpkg; sumber sama
+12.06.05.2007,Sukamandi,Merek,Luar,Luar,0.0,12779.126,,,"Audit internal, bukan ground truth",K074,Luar,0.0,12779.153717585416,128,1,Sinabung.gpkg; sumber sama
+12.06.03.2014,Bulanjulu,Barusjahe,Luar,Luar,0.0,15807.036,,,"Audit internal, bukan ground truth",K075,Luar,0.0,15807.007425469787,12,1,Sinabung.gpkg; sumber sama
+12.06.07.2003,Kidupen,Juhar,Luar,Luar,0.0,16942.869,,,"Audit internal, bukan ground truth",K076,Luar,0.0,16942.851823939713,42,1,Sinabung.gpkg; sumber sama
+12.06.06.2021,Gurubenua,Munte,Luar,Luar,0.0,5530.53,,,"Audit internal, bukan ground truth",K077,Luar,0.0,5530.556838775028,27,1,Sinabung.gpkg; sumber sama
+12.06.08.2017,Kutambaru Punti,Tigabinanga,Luar,Luar,0.0,20451.869,,,"Audit internal, bukan ground truth",K078,Luar,0.0,20451.836052042396,231,1,Sinabung.gpkg; sumber sama
+12.06.09.2006,Durin Rugun,Laubaleng,Luar,Luar,0.0,27993.749,,,"Audit internal, bukan ground truth",K079,Luar,0.0,27993.707723687843,19,1,Sinabung.gpkg; sumber sama
+12.06.07.2022,Sukababo,Juhar,Luar,Luar,0.0,8898.946,,,"Audit internal, bukan ground truth",K080,Luar,0.0,8898.917946148404,124,1,Sinabung.gpkg; sumber sama
+12.06.17.2012,Penampen,Tiganderket,Luar,Luar,0.0,3537.832,,,"Audit internal, bukan ground truth",K081,Luar,0.0,3537.872370473718,185,1,Sinabung.gpkg; sumber sama
+12.06.04.2008,Bunuraya,Tigapanah,Luar,Luar,0.0,7139.136,,,"Audit internal, bukan ground truth",K082,Luar,0.0,7139.201325341857,16,1,Sinabung.gpkg; sumber sama
+12.06.08.2002,Kem Kem,Tigabinanga,Luar,Luar,0.0,17721.092,,,"Audit internal, bukan ground truth",K083,Luar,0.0,17721.081864767093,38,1,Sinabung.gpkg; sumber sama
+12.06.16.2006,Kebayaken,Naman Teran,Luar,Luar,0.0,1701.311,,,"Audit internal, bukan ground truth",K084,Luar,0.0,1701.2938990192624,159,1,Sinabung.gpkg; sumber sama
+12.06.13.2010,Buah Raya,Kutabuluh,Luar,Luar,0.0,11048.996,,,"Audit internal, bukan ground truth",K085,Luar,0.0,11048.967353674336,221,1,Sinabung.gpkg; sumber sama
+12.06.08.1019,Tiga Binanga,Tigabinanga,Luar,Luar,0.0,12834.562,,,"Audit internal, bukan ground truth",K086,Luar,0.0,12834.554231991939,134,1,Sinabung.gpkg; sumber sama
+12.06.05.2005,Nagara,Merek,Luar,Luar,0.0,16277.557,,,"Audit internal, bukan ground truth",K087,Luar,0.0,16277.570734099108,81,1,Sinabung.gpkg; sumber sama
+12.06.06.2020,Sukarame,Munte,Luar,Luar,0.0,3584.026,,,"Audit internal, bukan ground truth",K088,Luar,0.0,3584.037556343932,130,1,Sinabung.gpkg; sumber sama
+12.06.17.2015,Narigunung II,Tiganderket,Luar,Luar,0.0,5621.399,,,"Audit internal, bukan ground truth",K089,Luar,0.0,5621.412208155884,238,1,Sinabung.gpkg; sumber sama
+12.06.06.2010,Pertumbungen,Munte,Luar,Luar,0.0,7161.929,,,"Audit internal, bukan ground truth",K090,Luar,0.0,7161.896928033673,98,1,Sinabung.gpkg; sumber sama
+12.06.09.2015,Pintu Angin,Laubaleng,Luar,Luar,0.0,40717.207,,,"Audit internal, bukan ground truth",K091,Luar,0.0,40717.227121253934,245,1,Sinabung.gpkg; sumber sama
+12.06.09.2013,Buluh Pancur,Laubaleng,Luar,Luar,0.0,28152.994,,,"Audit internal, bukan ground truth",K092,Luar,0.0,28153.03638085033,145,1,Sinabung.gpkg; sumber sama
+12.06.03.2008,Barusjahe,Barusjahe,Luar,Luar,0.0,14227.444,,,"Audit internal, bukan ground truth",K093,Luar,0.0,14227.403688872695,5,1,Sinabung.gpkg; sumber sama
+12.06.08.2004,Kuala,Tigabinanga,Luar,Luar,0.0,17442.667,,,"Audit internal, bukan ground truth",K094,Luar,0.0,17442.65895142206,46,1,Sinabung.gpkg; sumber sama
+12.06.10.2007,Bandar Purba,Mardingding,Luar,Luar,0.0,37686.072,,,"Audit internal, bukan ground truth",K095,Luar,0.0,37686.104909905385,140,1,Sinabung.gpkg; sumber sama
+12.06.14.2004,Melas,Dolat Rayat,Luar,Luar,0.0,8400.1,,,"Audit internal, bukan ground truth",K096,Luar,0.0,8400.07065110451,181,1,Sinabung.gpkg; sumber sama
+12.06.07.2005,Bekilang,Juhar,Luar,Luar,0.0,12193.43,,,"Audit internal, bukan ground truth",K097,Luar,0.0,12193.401328821195,8,1,Sinabung.gpkg; sumber sama
+12.06.07.2018,Ketawaren,Juhar,Luar,Luar,0.0,16766.598,,,"Audit internal, bukan ground truth",K098,Luar,0.0,16766.57152778694,41,1,Sinabung.gpkg; sumber sama
+12.06.10.2004,Rimo Bunga,Mardingding,Luar,Luar,0.0,29947.907,,,"Audit internal, bukan ground truth",K099,Luar,0.0,29947.93992616315,189,1,Sinabung.gpkg; sumber sama
+12.06.03.2018,Sarimanis,Barusjahe,Luar,Luar,0.0,13783.635,,,"Audit internal, bukan ground truth",K100,Luar,0.0,13783.637600131597,249,1,Sinabung.gpkg; sumber sama

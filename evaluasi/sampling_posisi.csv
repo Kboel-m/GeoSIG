@@ -1,0 +1,51 @@
+﻿sampel,strata,id_sumber,nama,lon,lat,x_utm47n,y_utm47n,x_ref,y_ref,sumber_ref,tanggal_ref,dx,dy,status
+P001,sekolah,10201991,SMA NEGERI 1 TIGAPANAH,98.51531,3.08118,446142.9423,340578.5069,,,,,,,Belum diverifikasi
+P002,sekolah,10202043,SD NEGERI 040454 PECEREN,98.517381,3.195276,446378.8859,353190.2659,,,,,,,Belum diverifikasi
+P003,sekolah,10202100,SD NEGERI 040444 KABANJAHE,98.4857,3.094,442853.3819,341997.1423,,,,,,,Belum diverifikasi
+P004,sekolah,10201975,SMP NEGERI 1 SIMPANGEMPAT,98.4691,3.1166,441010.0693,344496.2104,,,,,,,Belum diverifikasi
+P005,sekolah,69912568,PAUD RAHAYU CHANDRA BETHANIA,98.504848,3.121177,444982.4799,345000.2066,,,,,,,Belum diverifikasi
+P006,sekolah,10202122,SD NEGERI 043939 KUTAGALUH,98.299817,3.154168,422202.4669,348660.0256,,,,,,,Belum diverifikasi
+P007,sekolah,69911133,TK NURUL ISLAM,98.3627,3.1347,429188.4045,346503.541,,,,,,,Belum diverifikasi
+P008,sekolah,10202026,SMK NEGERI 1 MERDEKA,98.503702,3.20233,444859.4277,353970.7222,,,,,,,Belum diverifikasi
+P009,sekolah,10258530,SD NEGERI 040482 GAJAH,98.478181,3.160278,442021.5227,349323.7835,,,,,,,Belum diverifikasi
+P010,sekolah,10201994,SMA NEGERI 1 BERASTAGI,98.50871,3.187261,445415.053,352304.7638,,,,,,,Belum diverifikasi
+P011,sekolah,10261929,TK GBKP GLORIA II CINTA RAKYAT,98.4785,3.1915,442058.7076,352774.9842,,,,,,,Belum diverifikasi
+P012,sekolah,10202157,SD NEGERI 043951 SURBAKTI,98.452794,3.137395,439199.4028,346795.7831,,,,,,,Belum diverifikasi
+P013,sekolah,10201878,SD NEGERI 048472 KUTAMBELIN,98.445922,3.200026,438439.5253,353719.3284,,,,,,,Belum diverifikasi
+P014,sekolah,10220328,SD NEGERI 040456 BERASTAGI,98.509208,3.16534,445469.2347,349881.6447,,,,,,,Belum diverifikasi
+P015,sekolah,10220346,SD NEGERI 048098 KUTAMBELIN,98.463753,3.059379,440412.7413,338171.4099,,,,,,,Belum diverifikasi
+P016,sekolah,69981652,TK GEMILANG,98.5082,3.1861,445358.3266,352176.4568,,,,,,,Belum diverifikasi
+P017,sekolah,10202038,SD NEGERI 040481 CINTA RAKYAT,98.466,3.1831,440669.3733,351847.1749,,,,,,,Belum diverifikasi
+P018,sekolah,10202150,SD NEGERI 044828 KABAN,98.500569,3.136884,444507.8441,346736.6447,,,,,,,Belum diverifikasi
+P019,sekolah,10201988,SMA NEGERI 1 TIGANDERKET,98.3695,3.1344,429943.976,346469.9218,,,,,,,Belum diverifikasi
+P020,sekolah,10201872,SD NEGERI 047176 SIRUMBIA,98.432766,3.102893,436971.9453,342983.1595,,,,,,,Belum diverifikasi
+P021,sekolah,10202146,SD NEGERI 044833 NARI GUNUNG,98.312005,3.148566,423556.336,348039.8701,,,,,,,Belum diverifikasi
+P022,sekolah,69933256,PAUD INSAN CEMERLANG,98.3933,3.069,432584.3968,339239.0774,,,,,,,Belum diverifikasi
+P023,sekolah,10201957,SMP SWASTA METHODIST KABANJAHE,98.501819,3.107165,444645.1803,343451.514,,,,,,,Belum diverifikasi
+P024,sekolah,10201896,SD NEGERI 046574 SADAPERARIH,98.467509,3.170082,440836.2961,350408.1015,,,,,,,Belum diverifikasi
+P025,sekolah,70028151,SMA Swasta Advent Bilingual,98.50977,3.130213,445529.8544,345998.7665,,,,,,,Belum diverifikasi
+P026,fasilitas_kesehatan,556,Rumah Sakit Efarina Etaham Berastagi,98.507523,3.145504,445280.9762,347689.1117,,,,,,,Belum diverifikasi
+P027,fasilitas_kesehatan,7878,Puskesmas Cimbang,98.395614,3.107965,432843.9826,343546.1005,,,,,,,Belum diverifikasi
+P028,fasilitas_kesehatan,7870,Puskesmas Kutabuluhgugung,98.278792,3.176507,419867.9679,351131.0222,,,,,,,Belum diverifikasi
+P029,fasilitas_kesehatan,7826,Puskesmas Pembantu Sumbul,98.505513,3.132402,445056.9555,346240.955,,,,,,,Belum diverifikasi
+P030,fasilitas_kesehatan,7861,Puskesmas Pembantu Kutagugung,98.303742,3.049179,422630.965,337054.0954,,,,,,,Belum diverifikasi
+P031,fasilitas_kesehatan,7859,Puskesmas Kutatengah,98.436952,3.151447,437439.964,348350.0068,,,,,,,Belum diverifikasi
+P032,fasilitas_kesehatan,7854,Puskesmas Pembantu Gundaling,98.505686,3.184729,445078.9279,352025.0433,,,,,,,Belum diverifikasi
+P033,fasilitas_kesehatan,7858,Puskesmas Ujungpayung,98.402759,3.108819,433637.9776,343640.0497,,,,,,,Belum diverifikasi
+P034,fasilitas_kesehatan,7869,Puskesmas Pembantu B.K.I.A Laubuluh,98.269709,3.179504,418858.9531,351463.0263,,,,,,,Belum diverifikasi
+P035,fasilitas_kesehatan,7877,Puskesmas Munte,98.349099,3.073759,427672.9632,339768.0251,,,,,,,Belum diverifikasi
+P036,balai_kantor_lapangan,29574,Kantor Desa Jeraya,98.437825,3.136584,437536.0816,346707.0176,,,,,,,Belum diverifikasi
+P037,balai_kantor_lapangan,29617,Kantor Desa Kacaribu,98.464381,3.08752,440484.0853,341282.0269,,,,,,,Belum diverifikasi
+P038,balai_kantor_lapangan,29506,Kantor Desa Gongsol,98.502197,3.2014,444692.1624,353868.0032,,,,,,,Belum diverifikasi
+P039,balai_kantor_lapangan,29530,Kantor Desa Narigunungsatu,98.31549,3.156277,423944.1356,348891.9993,,,,,,,Belum diverifikasi
+P040,balai_kantor_lapangan,29621,Kantor Desa Bungabaru,98.299888,3.082701,422205.1045,340759.9445,,,,,,,Belum diverifikasi
+P041,balai_kantor_lapangan,29547,Kantor Desa Salit,98.497394,3.061635,444151.1134,338418.9736,,,,,,,Belum diverifikasi
+P042,balai_kantor_lapangan,29528,Kantor Desa Parbesi,98.269659,3.111466,418848.1366,343941.9482,,,,,,,Belum diverifikasi
+P043,balai_kantor_lapangan,29583,Kantor Desa Semangat,98.491381,3.176308,443489.0621,351094.9772,,,,,,,Belum diverifikasi
+P044,balai_kantor_lapangan,29520,Kantor Lurah Gundalingdua,98.502484,3.183451,444723.0906,351883.9473,,,,,,,Belum diverifikasi
+P045,balai_kantor_lapangan,29591,Kantor Desa Bekerah,98.419217,3.164102,435470.1499,349749.9605,,,,,,,Belum diverifikasi
+P046,jembatan,131915,,98.483049,3.110169,442559.6798,343784.5711,,,,,,,Belum diverifikasi
+P047,jembatan,132144,,98.427391,3.205263,436380.9064,354299.3514,,,,,,,Belum diverifikasi
+P048,jembatan,132141,,98.427611,3.153263,436402.1652,348551.3109,,,,,,,Belum diverifikasi
+P049,jembatan,132305,,98.507756,3.052193,445302.075,337374.7467,,,,,,,Belum diverifikasi
+P050,jembatan,132202,,98.336064,3.136173,426228.802,346668.2055,,,,,,,Belum diverifikasi
